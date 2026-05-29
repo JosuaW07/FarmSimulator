@@ -1,0 +1,26 @@
+.screen {
+    width: 800px;
+    height: 600px;
+    background-color: black;
+    overflow: hidden;
+    position: relative;
+    border: 2px solid white;
+    margin: 20px auto;
+}
+
+.map {
+    background-image: url("./assets/gras.jpg");
+    position: absolute;
+    transition: transform 0.2s ease-out;
+}
+
+.player {
+    width: 40px;
+    height: 40px;
+    background-image: url("./assets/hat.png");
+    background-size: contain;
+    background-repeat: no-repeat;
+    position: absolute;
+    top: calc(50% - 10px);
+    left: calc(50% - 10px);
+}
